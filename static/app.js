@@ -144,7 +144,7 @@ async function renderHome() {
         <p class="lede">上传 PDF 或 Word，先核对拆题，再做阅读、听力、选词填空和写作翻译。一套卷也可以按写作、听力、阅读、翻译分开做、分开交。客观题在该部分交卷后计分，写作和翻译只对照，不打分。</p>
       </div>
     </div>
-    ${data.vocab && data.vocab.ready ? "" : `<div class="banner warn">还没有词表。把 CSV 或 Excel 上传到「词表」，或放到 data/vocab/default.csv（资料文件夹里带「单词」列的表也可以）后点扫描。表头是：单词、出现次数、文档频数、排名、中文释义、固定搭配、常见短语及含义。软件自带的是一份原创示例词表。</div>`}
+    ${data.vocab && data.vocab.ready ? "" : `<div class="banner warn">还没有词表。把 CSV 或 Excel 上传到「词表」，或放到 data/vocab/default.csv（资料文件夹里带「单词」列的表也可以）后点扫描。表头是：单词、出现次数、文档频数、排名、中文释义、固定搭配、常见短语及含义。软件自带 14180 个词的词频表，供本机查询，不是官方大纲。</div>`}
     ${scan ? scanBanner(scan) : ""}
     <div class="drop" id="drop">
       <div class="drop-icon"><svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15.5V7"/><path d="M8.5 10.5 12 7l3.5 3.5"/><path d="M5 17.5v1a1.5 1.5 0 0 0 1.5 1.5h11A1.5 1.5 0 0 0 19 18.5v-1"/></svg></div>

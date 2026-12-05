@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import hashlib
 import shutil
 from pathlib import Path
 
@@ -14,6 +15,8 @@ from app.vocab import rows_from_upload
 ROOT = Path(__file__).resolve().parents[1]
 EXAM = ROOT / "data" / "seed" / "原创示例-四级布局模拟卷.txt"
 VOCAB = ROOT / "data" / "vocab" / "default.csv"
+VOCAB_SHA256 = "8b4855a480976fdf4ec0003322a5769adef3dc2e69ea5e8fbfeff34391c82dd9"
+VOCAB_ROWS = 14180
 
 EXPECTED = {
     "1": "B",
@@ -129,22 +132,20 @@ def test_sample_exam_parses_as_original_cet4_layout():
     assert "薄荷" in translation["passage"]
 
 
-def test_sample_word_list_uses_the_app_columns():
+def test_builtin_word_list_is_the_frequency_table():
     data = VOCAB.read_bytes()
-    assert data.startswith("\ufeff".encode("utf-8")) or "单词".encode() in data[:200]
+    assert hashlib.sha256(data).hexdigest() == VOCAB_SHA256
+    assert data.startswith(b"\xef\xbb\xbf")
     rows = rows_from_upload(VOCAB.name, data)
-    words = {row["word"] for row in rows}
-    assert 40 <= len(rows) <= 80
-    for needed in ("bicycle", "repair", "notebook", "scallion", "audio", "sample"):
-        assert needed in words
-    repair = next(row for row in rows if row["word"] == "repair")
-    assert "修理" in repair["definition"]
-    assert "repair desk" in repair["collocations"]
-    assert repair["rank"] > 400
-    text = EXAM.read_text(encoding="utf-8")
-    assert "repair desk" in text
-    assert "blank notebook" in text
-    assert "form a habit" in text
+    by_word = {row["word"]: row for row in rows}
+    assert len(rows) == VOCAB_ROWS
+    assert len(by_word) == VOCAB_ROWS
+    for needed in ("bicycle", "repair", "notebook", "student", "word"):
+        assert needed in by_word
+    assert by_word["bicycle"]["definition"]
+    assert by_word["word"]["count"] == 172
+    assert by_word["word"]["rank"] == 152
+    assert "出现次数" in data.decode("utf-8-sig").splitlines()[0]
 
 
 def test_launch_imports_sample_and_sections_submit(tmp_path, monkeypatch):
@@ -164,7 +165,8 @@ def test_launch_imports_sample_and_sections_submit(tmp_path, monkeypatch):
 
         home = client.get("/api/home").json()
         assert home["vocab"]["ready"] is True
-        assert home["vocab"]["count"] >= 40
+        assert home["vocab"]["count"] == VOCAB_ROWS
+        assert home["vocab"]["filename"] == "default.csv"
         assert home["vocab"]["source"] == "builtin"
         assert home["unparsed"] == []
         assert len(home["papers"]) == 1
@@ -221,14 +223,14 @@ def test_launch_imports_sample_and_sections_submit(tmp_path, monkeypatch):
         found = client.get("/api/vocab/lookup", params={"q": "bicycle"}).json()
         assert found["items"]
         assert found["items"][0]["word"].lower() == "bicycle"
-        assert "自行车" in found["items"][0]["definition"]
+        assert found["items"][0]["definition"]
 
         from app.points import study_item
 
-        marked = study_item(passage=EXAM.read_text(encoding="utf-8"))
-        phrases = {point["word"].casefold() for point in marked["points"] if point["kind"] == "collocation"}
-        assert "repair desk" in phrases
-        assert "blank notebook" in phrases
+        marked = study_item(stem="The student returned a notebook to the library.")
+        lemmas = {point["word"].casefold() for point in marked["points"] if point["kind"] == "word"}
+        assert "student" in lemmas
+        assert "library" in lemmas
 
 
 def test_tree_does_not_ship_private_or_published_materials():

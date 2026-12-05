@@ -373,7 +373,7 @@ def _records(headers: list[Any], body: Iterable[list[Any]]) -> list[dict[str, An
         cells = list(row)
         raw_word = cells[mapping["word"]] if mapping["word"] < len(cells) else ""
         word = str(raw_word or "").strip()
-        if not word or word.lower() in {"单词", "word"}:
+        if not word:
             continue
         key = word.lower()
         if not re.search(r"[a-z]", key):
@@ -384,6 +384,11 @@ def _records(headers: list[Any], body: Iterable[list[Any]]) -> list[dict[str, An
             if idx is None or idx >= len(cells):
                 return None
             return cells[idx]
+
+        # A repeated header row uses the column title "word". The English word
+        # "word" in a frequency table has a numeric count or rank, so keep it.
+        if key == "word" and _parse_int(cell("count")) is None and _parse_int(cell("rank")) is None:
+            continue
 
         records.append(
             {
