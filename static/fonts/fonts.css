@@ -1,0 +1,32 @@
+/* 子集化本地字体，三套主题共用。不要改成 Google Fonts / CDN。
+ * 字体在文件内的家族名是 CET Sans SC / CET Serif SC（OFL 保留名限制，不可继续用 Noto 作为修改后家族名）。
+ * 源字体：Noto Sans CJK SC、Noto Serif CJK SC，SIL Open Font License 1.1，见同目录 LICENSE.md 与 OFL.txt。
+ */
+@font-face {
+  font-family: "CET Sans SC";
+  src: url("NotoSansSC-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CET Sans SC";
+  src: url("NotoSansSC-Bold.woff2") format("woff2");
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CET Serif SC";
+  src: url("NotoSerifSC-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "CET Serif SC";
+  src: url("NotoSerifSC-Bold.woff2") format("woff2");
+  font-weight: 600 700;
+  font-style: normal;
+  font-display: swap;
+}

@@ -1,0 +1,239 @@
+原创示例：四级布局模拟卷
+
+Part I Writing
+
+Directions: For this part, you are allowed 30 minutes to write an essay of at least 120 words and no more than 180 words. This task is an original sample written for this open-source practice app. It is not an official exam item, and it is not taken from any training course.
+
+本卷是原创示例，只用来演示软件怎么拆题。它与考试主办方无关，也与任何培训机构无关。
+
+Write on this topic: Returning a borrowed tool the same day. Explain why a small shared repair desk depends on that habit, and give one example from campus life.
+
+Part II Listening Comprehension
+
+Section A
+
+Directions: In this section you will hear one short news report. At the end of the report you will hear two questions. The report and the questions are spoken only once in a real test. This sample ships as text, with no audio file. After each question, choose the best answer from A), B), C) and D).
+
+Questions 1 and 2 are based on the news report you have just heard.
+
+1. What will the bicycle club offer on Saturday?
+A) A paid tour of the city
+B) A free repair hour
+C) A race around the lake
+D) A lecture on traffic laws
+2. Why does that hour start at nine?
+A) The shop closes at noon
+B) The coach arrives only at night
+C) The library opens then and students pass the shed
+D) The pumps must dry overnight
+
+Section B
+
+Directions: In this section you will hear one conversation. At the end of the conversation you will hear three questions. Choose the best answer from A), B), C) and D).
+
+Questions 3 to 5 are based on the conversation you have just heard.
+
+3. What does Mei hope to find at the fountain?
+A) A new bicycle
+B) A concert ticket
+C) A bowl of soup
+D) A blank notebook
+4. What will Lin bring to the trade?
+A) A used dictionary
+B) A blank notebook
+C) A patch kit
+D) Two concert tickets
+5. When will they meet?
+A) At six, before the night market opens
+B) At noon in the canteen
+C) After the library closes
+D) On Sunday morning
+
+Section C
+
+Directions: In this section you will hear one short passage. At the end of the passage you will hear three questions. Choose the best answer from A), B), C) and D).
+
+Questions 6 to 8 are based on the passage you have just heard.
+
+6. When is the quiet reading hour?
+A) Monday at dawn
+B) Friday at noon
+C) Wednesday evening
+D) Sunday night
+7. Where do students put their phones?
+A) On the canteen tables
+B) In a basket by the door
+C) In the library lockers
+D) Inside the garden boxes
+8. What point did the volunteer make?
+A) Finish a whole novel in one hour
+B) Copy the map into a phone
+C) Turn off every light
+D) Stay with one page instead of racing
+
+Part III Reading Comprehension
+
+Section A
+
+Directions: In this section there is a passage with ten blanks. Select one word for each blank from the word bank. Each choice is marked with a letter. You may not use any of the words in the bank more than once. This passage is an original sample.
+
+Questions 26 to 35 are based on the following passage.
+
+A small repair desk opened beside the bicycle shed last month. Students can (26) a broken lamp or a flat tire to the desk without paying a fee. The desk keeps a wooden (27) of tools and asks each person to sign a notebook. Most tools come back the same (28). A volunteer reads that notebook every (29) morning and writes a short note if a tool is still out. The desk is not a shop. A sign says the desk does not (30) tools. It only lends them. Its aim is to help a student (31) a small problem before class. Last Thursday a first-year student arrived with a lamp whose switch had (32). The volunteer showed her one screw and let her finish the job. She added a thank-you line in the notebook. The club hopes the desk will (33) a habit of fixing things instead of throwing them away. A poster on the shed says the tools are (34) property. Anyone who studies here may use them, and anyone who takes a tool should (35) it clean.
+
+A) bring
+B) chest
+C) day
+D) weekday
+E) sell
+F) solve
+G) failed
+H) form
+I) shared
+J) return
+K) purchase
+L) private
+M) midnight
+N) ignore
+O) weekly
+
+Section B
+
+Directions: In this section you are going to read a passage with seven statements attached to it. Each statement contains information given in one of the paragraphs. Identify the paragraph from which the information is derived. You may choose a paragraph more than once. Each paragraph is marked with a letter. The paragraphs below are original sample text.
+
+Questions 36 to 42 are based on the following passage.
+
+[A] The book table by the fountain opens on Thursday from five to seven. Each used book sits on a card with the owner's name and the title they hope to find. At seven Lin carries the leftover books home. She brings the same books back the next Thursday. She will not move them to the library donation shelf, because that shelf follows a different rule.
+[B] The night market at the east gate starts after the last class. Stalls sell tea and steamed buns. They do not sell textbooks. The market gets loud, so students who still want to talk usually meet before it opens.
+[C] On clear evenings a student sits on the library steps and reads one poem aloud at eight. There is no microphone. People who stop to listen leave when the poem ends, and the steps are quiet again.
+[D] The west dorm holds a quiet reading hour on Wednesday evening. Phones go into a basket by the door, and nobody plays music. At the end a volunteer reads one short paragraph. Last week the paragraph was about a torn map mended with clear tape.
+[E] The repair desk stands beside the bicycle shed. Tools live in a wooden chest, and every borrower signs the notebook. A poster on the shed says the tools are shared property. The desk does not sell bicycles, and it expects each tool back on the same day.
+[F] In the canteen corner, Thursday soup costs nothing if you bring your own bowl. The kitchen also takes a bunch of mint and scallions every Monday. The leaves come from boxes on a roof, not from a shop.
+[G] A campus map in the student hall was torn along one fold and later mended with tape. A small note in the corner mentions the Wednesday reading hour and the Thursday book table at the fountain. The note does not give prices.
+[H] Several wooden boxes on the west dorm roof hold mint and scallions. The garden club waters them on Saturday morning with a hose from the stairwell tap. The club refused to add roses, because roses need more water than the shared barrels can spare. The herbs are for soup, not for sale.
+36. Tea and steamed buns are sold after the last class, and textbooks are not.
+37. A poem is read aloud at eight on clear evenings, without a microphone.
+38. Leftover books are carried home at seven and brought back the next Thursday.
+39. A poster beside the shed says the tools are shared property.
+40. Phones go into a basket by the door on Wednesday evening.
+41. A mended campus map carries a note about the Wednesday reading hour.
+42. Thursday soup costs nothing when you bring your own bowl.
+
+Section C
+
+Directions: This section has two original passages. Answer the questions after each passage.
+
+Passage One
+
+Questions 46 to 49 are based on the following passage.
+
+The garden club keeps mint and scallions in long boxes on the west dorm roof. On Saturday morning the members connect a hose to the tap in the stairwell and water every box. The herbs are not for sale. Each Monday the club cuts a small bunch and leaves it in the canteen kitchen, with a card that says the leaves are for soup. A student who wants a bunch for a dorm meal writes a request in the club notebook before Friday. Last month someone asked the club to plant roses. The members said no. Roses drink more water, and the roof barrels are already shared with the repair desk downstairs. The club president wrote one line in the notebook: a garden should help make the week's soup before it tries to look like a park.
+
+46. What do the boxes on the roof hold?
+A) Roses and lilies
+B) Mint and scallions
+C) Rice and wheat
+D) Only empty soil
+47. Where does the Monday bunch go?
+A) To a shop outside the campus
+B) Into the night market
+C) To the canteen kitchen
+D) To the library steps
+48. Why were roses refused?
+A) The canteen banned every flower
+B) The roof cannot hold a single box
+C) The only hose belongs to a teacher
+D) Roses need more water than the shared barrels can spare
+49. What should the garden do first, according to the club president?
+A) Win a city flower prize
+B) Help make the week's soup
+C) Replace the repair desk
+D) Look like a public park
+
+Passage Two
+
+Questions 50 to 52 are based on the following passage.
+
+Lin started the Thursday book table because a class group chat kept losing photos of covers. At the fountain, each book rests on a card. The card shows the owner's name and the title they hope to find. Nobody scans a code. Mei, who runs the table with Lin, says the slow part is the point: you stand there and read the card. Last Thursday a physics student left a grammar book and took a blank notebook. He told Mei he wanted paper, not another app, for the words he keeps mixing up. The table closes at seven even if a few books remain. Lin carries those books home and brings them back the next Thursday. She will not store them on the library donation shelf.
+
+50. Why did Lin start the book table?
+A) A group chat kept losing photos of covers
+B) The library asked her to sell books
+C) She wanted a stage for speeches
+D) The fountain was about to be removed
+51. What is written on the card under a book?
+A) A price and a phone number
+B) The owner's name and a title they hope to find
+C) A teacher's signature
+D) The year the book was printed
+52. What happens to books still on the table at seven?
+A) They are moved to the library donation shelf
+B) They stay by the fountain all night
+C) Lin takes them home and brings them back next Thursday
+D) They are sold at the night market
+
+Part IV Translation
+
+Directions: For this part, you are allowed 30 minutes to translate the following Chinese passage into English. The passage is an original sample for this practice app. It is not an official translation item.
+
+西边宿舍的楼顶上有几只木箱，里面种着薄荷和葱。每周六早上，园艺小组把水管接到楼梯间的水龙头上，给这些叶子浇水。叶子不拿去卖。每到周一，他们剪下一小把，放进食堂厨房，卡片上写着：拿去做汤。想带一把回宿舍的同学，要在周五之前把名字写进小组的笔记本。小组没有在楼顶种玫瑰，因为玫瑰更费水，而楼下的修理台也要用同一批水桶。
+
+参考答案
+
+以下答案只属于这份原创示例，不是任何正式考试的评分标准。
+
+1. B 自行车社周六提供的是免费修理时间。
+2. C 九点开始，是因为图书馆开门，学生会路过车棚。
+3. D Mei 想在喷泉旁换到一本空白笔记本。
+4. B Lin 会带去那本空白笔记本。
+5. A 两人约在六点，夜市开门之前。
+6. C 安静阅读时段在周三晚上。
+7. B 手机放在门口的篮子里。
+8. D 志愿者强调的是停在一页上，而不是赶速度。
+26. A 把灯或车胎带到修理台，用 bring。
+27. B 装工具的是一只木箱，用 chest。
+28. C 大多数工具当天回来，用 day。
+29. D 志愿者每个工作日早上看笔记本，用 weekday。
+30. E 告示说这里不出售工具，用 sell。
+31. F 目的是帮助学生解决小问题，用 solve。
+32. G 灯的开关坏了，用 failed。
+33. H 希望由此养成修理的习惯，用 form。
+34. I 海报写的是共用物品，用 shared。
+35. J 借走的工具应当清洁后归还，用 return。
+36. B 茶和包子在最后一节课后出售，课本不卖。
+37. C 晴朗的晚上八点有人朗读一首诗，没有麦克风。
+38. A 七点后剩下的书由 Lin 带回家，下周四再带来。
+39. E 车棚旁的海报写着工具是共用物品。
+40. D 周三晚上手机放进门口的篮子。
+41. G 补好的校园地图旁有一张提到周三阅读时段的便条。
+42. F 周四自带碗就可以免费喝汤。
+46. B 楼顶木箱里种的是薄荷和葱。
+47. C 周一剪下的那一把送到食堂厨房。
+48. D 玫瑰更费水，而水桶还要和楼下修理台共用。
+49. B 社长认为园子首先应当帮着做出这一周的汤。
+50. A Lin 办书摊，是因为班级群聊总是弄丢封面照片。
+51. B 卡片上是主人的名字，以及对方希望换到的书名。
+52. C 七点仍留在桌上的书由 Lin 带回家，下周四带回。
+
+写作范文
+
+A shared repair desk works only when each tool comes back the same day. The wooden chest is small. If one pump stays in a dorm, the next student cannot fix a flat tire before class. Returning a tool is not a grand gesture. It is how you form a habit that keeps the notebook honest.
+
+Last Thursday I borrowed a short screwdriver for a loose lamp switch. I finished the job in ten minutes and took the tool back before dinner. The volunteer did not need to send a note, and the next person found the screwdriver in the chest. If I had kept it overnight, the repair desk would have looked full on paper and empty in fact.
+
+That is why the poster calls the tools shared property. Sharing is not only taking. It is bringing the thing back while the day is still the same day.
+
+参考译文
+
+On the roof of the west dormitory there are several wooden boxes of mint and scallions. Every Saturday morning the garden club connects a hose to the tap in the stairwell and waters the leaves. The leaves are not for sale. Each Monday the club cuts a small bunch, leaves it in the canteen kitchen, and writes on a card that the herbs are for soup. A student who wants a bunch for a dorm meal must write their name in the club notebook before Friday. The club did not plant roses on the roof, because roses need more water, and the repair desk downstairs uses the same barrels.
+
+听力原文
+
+News Report
+The east-gate bicycle club will hold a free repair hour this Saturday beside the bicycle shed. Students may bring a soft tire or a loose pedal. Pumps and patch kits will be on a table, and a volunteer will watch the sign-up notebook. The hour starts at nine because the library opens then, and many students already walk past the shed on their way in. The club will not charge a fee and will not sell bicycles.
+
+Conversation
+Mei asked Lin whether the Thursday trade at the fountain was still on. Mei hoped to find a blank notebook, and she was bringing a grammar book. Lin said the blank notebook was already in her bag. She had thought about trading it for a used dictionary, but she would rather have the grammar book. They agreed to meet at six, before the night market opens, so they would not have to talk over the tea stall.
+
+Passage 1
+The west dorm holds a quiet reading hour on Wednesday evening. The lights stay on. Phones go into a basket by the door, and no one plays music. At the end, a student volunteer reads one short paragraph aloud. Last week the paragraph described how a torn campus map was mended with tape. Fourteen students came. The volunteer said the hour is not a race. The point is to stay with one page.
