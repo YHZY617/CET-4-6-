@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 140" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect x="36" y="22" width="128" height="96" rx="8" stroke-dasharray="5 4" opacity=".7"/>
+  <path d="M70 78v-16a30 30 0 0 1 60 0v16"/>
+  <path d="M70 72v18a7 7 0 0 0 7 7h5V72H70z"/>
+  <path d="M130 72v18a7 7 0 0 1-7 7h-5V72h12z"/>
+  <path d="M100 108v0" opacity="0"/>
+  <path d="M88 48h24" opacity=".55"/>
+</svg>
